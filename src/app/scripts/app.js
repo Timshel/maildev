@@ -4,7 +4,7 @@
  * App Config
  */
 
-const app = angular.module("mailDevApp", ["ngRoute", "ngResource", "ngSanitize", "ngCookies"]);
+const app = angular.module("mailDevApp", ["ngRoute", "ngResource", "ngSanitize"]);
 
 app.config([
   "$routeProvider",

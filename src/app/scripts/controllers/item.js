@@ -11,8 +11,7 @@ app.controller("ItemCtrl", [
   "$location",
   "Email",
   "$http",
-  "$cookies",
-  function ($scope, $rootScope, $routeParams, $location, Email, $http, $cookies) {
+  function ($scope, $rootScope, $routeParams, $location, Email, $http) {
     // Get the item data by route parameter
     const getItem = function () {
       Email.get(
@@ -131,14 +130,13 @@ app.controller("ItemCtrl", [
 
     // Relay email to
     $scope.relayTo = function (item) {
-      const lastRelayTo = $cookies.relayTo;
-
-      const relayTo = prompt("Please enter email address to relay", lastRelayTo);
+      const lastRelayTo = window.localStorage?.getItem("relayTo");
+      const relayTo = prompt("Please enter email address to relay", lastRelayTo ? lastRelayTo : "");
 
       if (relayTo) {
         if (validateEmail(relayTo)) {
           $scope.relay(item, relayTo);
-          $cookies.relayTo = relayTo;
+          window.localStorage?.setItem("relayTo", relayTo);
         } else {
           window.alert("The specified email address is not correct.");
         }
