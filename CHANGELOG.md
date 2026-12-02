@@ -1,3 +1,8 @@
+## 3.3.9
+
+- Upgrade dependencies
+- Remove angular-cookie use localStorage to store last replyTo
+
 ## 3.3.8
 
 - Upgrade dependencies
@@ -235,6 +240,7 @@
 - Exposed more event listener methods from `EventEmitter`
 - Added some Async support
 - `mailEventSubjectMapper` allow to define custom event `subject` (by default use the first recipient)
+
 
 
 
