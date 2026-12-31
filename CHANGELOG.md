@@ -1,3 +1,7 @@
+## 3.3.10
+
+- Upgrade dependencies
+
 ## 3.3.9
 
 - Upgrade dependencies

@@ -1,7 +1,7 @@
 {
   "name": "@timshel_npm/maildev",
   "description": "SMTP Server with async API and Web Interface for viewing and testing emails during development",
-  "version": "3.3.9",
+  "version": "3.3.10",
   "keywords": [
     "email",
     "e-mail",
@@ -60,23 +60,23 @@
     "commander": "15.1.0",
     "compression": "1.8.2",
     "cors": "2.8.6",
-    "dompurify": "3.5.0",
+    "dompurify": "3.5.2",
     "express": "5.3.0",
-    "jsdom": "31.0.1",
-    "mailparser": "3.15.1",
+    "jsdom": "31.3.0",
+    "mailparser": "3.15.17",
     "mime": "4.1.2",
-    "nodemailer": "10.6.2",
-    "smtp-server": "3.21.8",
+    "nodemailer": "11.4.1",
+    "smtp-server": "3.23.5",
     "socket.io": "4.8.4",
     "wildstring": "1.0.9"
   },
   "overrides": {
-    "cross-spawn": "8.0.0",
-    "engine.io": "6.6.13",
-    "glob": "15.0.0",
-    "minimatch": "11.0.10",
+    "glob": "15.0.20",
+    "js-yaml": "5.6.2",
+    "minimatch": "11.0.31",
+    "semver": "7.8.6",
     "uuid": "14.0.3",
-    "ws": "8.23.1"
+    "ws": "8.23.4"
   },
   "devDependencies": {
     "@types/express": "5.0.6",
@@ -86,10 +86,10 @@
     "jest": "30.5.2",
     "jest-mock": "30.5.2",
     "mocha": "12.0.3",
-    "nodemon": "3.1.14",
+    "nodemon": "3.1.15",
     "nyc": "18.0.0",
-    "prettier": "3.10.1",
-    "typescript": "7.0.2"
+    "prettier": "3.10.3",
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": ">=22.0.0"
